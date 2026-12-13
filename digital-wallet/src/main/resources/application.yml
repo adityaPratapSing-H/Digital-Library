@@ -5,7 +5,7 @@ spring:
   application:
     name: digital-wallet
   datasource:
-    url: jdbc:postgresql://localhost:5432/wallet_db
+    url: jdbc:postgresql://localhost:5433/wallet_db
     username: postgres
     password: postgres
   jpa:
