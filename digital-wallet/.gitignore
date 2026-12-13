@@ -1,0 +1,14 @@
+# Compiled output & Maven
+target/
+*.jar
+*.war
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
